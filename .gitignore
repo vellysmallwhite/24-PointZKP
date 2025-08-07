@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+.env
+
+# Node
+node_modules/
+
+# Build artifacts
+build/
+target/
+
+# Local circom compiler repo (ignore entirely)
+circom/
+
+# ZK artifacts (heavy, reproducible)
+*.wtns
+*.zkey
+*.ptau
+*.r1cs
+*.sym
+proof.json
+public.json
+verification_key.json
+
+# Exam demo generated
+circuits/exam_js/
+circuits/exam_cpp/
+
+# Other generated
+*.wasm
